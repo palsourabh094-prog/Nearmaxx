@@ -68,17 +68,17 @@ export function Trend({
           <CartesianGrid
             vertical={false}
             strokeDasharray="3 4"
-            stroke="#dce6df"
+            stroke="var(--line)"
           />
           <XAxis
             dataKey="label"
             axisLine={false}
             tickLine={false}
-            tick={{ fontSize: 11, fill: '#617068' }}
+            tick={{ fontSize: 11, fill: 'var(--muted)' }}
             minTickGap={12}
           />
           <YAxis
-            tick={{ fontSize: 11, fill: '#617068' }}
+            tick={{ fontSize: 11, fill: 'var(--muted)' }}
             axisLine={false}
             tickLine={false}
             width={50}
@@ -106,9 +106,9 @@ export function Trend({
           <Area
             dataKey="value"
             type="monotone"
-            stroke="#26674e"
+            stroke="var(--ink)"
             strokeWidth={2.6}
-            fill="#d9eade"
+            fill="var(--surface-selected)"
             fillOpacity={0.9}
             isAnimationActive={false}
           />

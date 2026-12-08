@@ -404,7 +404,7 @@ export function DemoAccount({ register }: { register: boolean }) {
         </div>
       </div>
       <div className="panel account-form">
-        <Tag tone="green">
+        <Tag tone="positive">
           <LogIn size={14} /> Demo accounts
         </Tag>
         <h2>{register ? 'Get started.' : 'Welcome back.'}</h2>

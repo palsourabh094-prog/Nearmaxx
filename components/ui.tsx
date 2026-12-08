@@ -86,13 +86,13 @@ export function Tag({
   tone = '',
 }: {
   children: ReactNode;
-  tone?: string;
+  tone?: '' | 'positive' | 'attention' | 'negative' | 'active' | 'dark';
 }) {
   return <span className={`tag ${tone}`}>{children}</span>;
 }
 export function Verified() {
   return (
-    <Tag tone="green">
+    <Tag tone="positive">
       <BadgeCheck size={14} /> Demo verified
     </Tag>
   );
@@ -100,12 +100,12 @@ export function Verified() {
 export function StatusTag({ status }: { status: Status }) {
   const tone =
     status === 'Completed' || status === 'Accepted'
-      ? 'green'
+      ? 'positive'
       : status === 'Cancelled'
-        ? 'red'
+        ? 'negative'
         : status === 'Pending'
-          ? 'amber'
-          : 'blue';
+          ? 'attention'
+          : 'active';
   return <Tag tone={tone}>{status}</Tag>;
 }
 export function Breadcrumb({

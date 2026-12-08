@@ -242,7 +242,7 @@ export function Notifications({ role }: { role: 'customer' | 'professional' }) {
                 <p>{row.detail}</p>
                 <small>{timestamp(row.at)} IST</small>
               </span>
-              {!row.read && <Tag tone="green">New</Tag>}
+              {!row.read && <Tag tone="positive">New</Tag>}
             </Link>
           ))
         ) : (

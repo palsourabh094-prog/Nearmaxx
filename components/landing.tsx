@@ -47,7 +47,7 @@ export function CategoryTiles() {
           return (
             <Link
               href={`/categories/${category.id}`}
-              className={`category-card ${category.color}`}
+              className="category-card"
               key={category.id}
             >
               <Photo
@@ -273,7 +273,7 @@ function ProCallout() {
           Showcase your work, reach nearby customers and run bookings from your
           own business workspace.
         </p>
-        <Link href="/professional/onboarding" className="btn cream">
+        <Link href="/professional/onboarding" className="btn inverse">
           Become a professional <ArrowRight size={17} />
         </Link>
       </div>
@@ -487,7 +487,7 @@ export function AboutPage({ become = false }: { become?: boolean }) {
       ) : (
         <>
           <div className="page-head">
-            <Tag tone="green">
+            <Tag tone="positive">
               <CircleCheck size={14} /> A connected local marketplace
             </Tag>
             <h1>From search to service.</h1>

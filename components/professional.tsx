@@ -323,7 +323,7 @@ export function ServicesManagement() {
                 </small>
               </div>
               <div className="actions">
-                <Tag tone={service.enabled ? 'green' : ''}>
+                <Tag tone={service.enabled ? 'positive' : ''}>
                   {service.enabled ? 'Enabled' : 'Disabled'}
                 </Tag>
                 <button
@@ -864,7 +864,11 @@ export function ProfessionalSettings() {
           <Panel title="Demo verification">
             <p>
               Identity status:{' '}
-              <Tag tone={pro.verification === 'verified' ? 'green' : 'amber'}>
+              <Tag
+                tone={
+                  pro.verification === 'verified' ? 'positive' : 'attention'
+                }
+              >
                 {pro.verification}
               </Tag>
             </p>
@@ -955,7 +959,7 @@ export function GrowthPage() {
       <div className="half-grid top-gap">
         <Panel
           title="Professional membership"
-          action={<Tag tone="amber">Proposed</Tag>}
+          action={<Tag tone="attention">Proposed</Tag>}
         >
           <p>
             A future plan could include richer customer insights and tools for
@@ -964,7 +968,7 @@ export function GrowthPage() {
         </Panel>
         <Panel
           title="Promoted listings & qualified leads"
-          action={<Tag tone="amber">Proposed</Tag>}
+          action={<Tag tone="attention">Proposed</Tag>}
         >
           <p>
             Future paid visibility would carry a sponsored label. Qualified lead
@@ -1042,7 +1046,7 @@ export function Onboarding() {
   return (
     <main id="main" className="wrap inner-page page-section booking-page">
       <div className="page-head">
-        <Tag tone="green">
+        <Tag tone="positive">
           <BadgeCheck size={15} /> Demo onboarding
         </Tag>
         <h1>Make your skill discoverable.</h1>
@@ -1248,7 +1252,7 @@ export function Onboarding() {
             Add what customers need to decide: a clear service, price, working
             hours and examples of your work.
           </p>
-          <Tag tone="green">Sample information only</Tag>
+          <Tag tone="positive">Sample information only</Tag>
         </Panel>
       </div>
     </main>

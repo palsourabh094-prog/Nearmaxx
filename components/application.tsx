@@ -160,7 +160,7 @@ export function Application({
           <SiteFooter />
         </>
       )}
-      <Toaster richColors closeButton position="top-right" />
+      <Toaster closeButton position="top-right" />
     </>
   );
 }

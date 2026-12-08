@@ -340,10 +340,10 @@ export function Providers({
                       <Tag
                         tone={
                           pro.verification === 'verified'
-                            ? 'green'
+                            ? 'positive'
                             : pro.verification === 'flagged'
-                              ? 'red'
-                              : 'amber'
+                              ? 'negative'
+                              : 'attention'
                         }
                       >
                         {pro.verification}

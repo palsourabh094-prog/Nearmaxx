@@ -142,7 +142,7 @@ export function ProCard({
             </>
           )}
         </span>
-        <Tag tone={today || tomorrow ? 'green' : ''}>
+        <Tag tone={today || tomorrow ? 'positive' : ''}>
           <Clock3 size={13} />{' '}
           {today ? 'Available today' : tomorrow ? 'Tomorrow' : 'Check schedule'}
         </Tag>
@@ -585,7 +585,7 @@ function LocalMap({ pros }: { pros: Professional[] }) {
   return (
     <>
       <div className="local-map">
-        <Tag tone="green">Illustrative map · {state.area}</Tag>
+        <Tag tone="positive">Illustrative map · {state.area}</Tag>
         <span
           className="map-origin"
           style={position(origin.lat, origin.lng)}

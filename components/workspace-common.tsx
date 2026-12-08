@@ -50,7 +50,7 @@ export function WorkHeading({
         <h1>{title}</h1>
         <p>{description}</p>
       </div>
-      {action ?? <Tag tone="green">Demo data</Tag>}
+      {action ?? <Tag tone="positive">Demo data</Tag>}
     </div>
   );
 }
@@ -391,7 +391,7 @@ export function BookingDetail({ id, role }: { id: string; role: Role }) {
                   </div>
                   <p>{review.comment}</p>
                   {review.hidden && (
-                    <Tag tone="amber">Hidden from public profile</Tag>
+                    <Tag tone="attention">Hidden from public profile</Tag>
                   )}
                 </>
               ) : (

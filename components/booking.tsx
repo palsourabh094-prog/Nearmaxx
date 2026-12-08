@@ -547,7 +547,7 @@ export function BookingFlow({
               </div>
             </dl>
           )}
-          <Tag tone="green">
+          <Tag tone="positive">
             <ShieldCheck size={14} /> Demonstration only
           </Tag>
         </Panel>
@@ -583,7 +583,7 @@ export function BookingConfirmation({ id }: { id?: string }) {
         <span className="confirm-icon">
           <CheckCircle2 size={42} />
         </span>
-        <Tag tone="green">Demo booking</Tag>
+        <Tag tone="positive">Demo booking</Tag>
         <h1>Booking requested.</h1>
         <p>
           {pro?.name} can accept the request from their professional workspace.

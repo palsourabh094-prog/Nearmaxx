@@ -13,7 +13,6 @@ export const categories = [
       'Appliance Repair',
     ],
     examples: 'Electricians · Plumbers · AC repair',
-    color: 'orange',
   },
   {
     id: 'beauty-grooming',
@@ -27,7 +26,6 @@ export const categories = [
       'Grooming Specialist',
     ],
     examples: 'Hairstylists · Makeup artists · Barbers',
-    color: 'pink',
   },
   {
     id: 'fitness',
@@ -40,7 +38,6 @@ export const categories = [
       'Strength Trainer',
     ],
     examples: 'Personal trainers · Yoga · Strength',
-    color: 'green',
   },
 ] as const satisfies readonly {
   id: Category;
@@ -48,7 +45,6 @@ export const categories = [
   intro: string;
   skills: readonly string[];
   examples: string;
-  color: string;
 }[];
 
 export const areas: Area[] = [
